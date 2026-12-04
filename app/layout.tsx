@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Hanken_Grotesk } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Reveal } from "@/components/reveal";
 import { jsonLd } from "@/lib/jsonld";
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* chrome lives in the (site) and (campaign) group layouts */}
         {children}
         <Reveal />
+        <Analytics />
       </body>
     </html>
   );
